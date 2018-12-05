@@ -15,6 +15,7 @@ USABILITY REQUIREMENTS (what the program should look like?)
 lists all created lists,
 lists all items in each list,
 lists the salary for each listing,
+lists the location of job,
 
 RELIABILITY REQUIREMENTS (how reliable the system should be?)
 
