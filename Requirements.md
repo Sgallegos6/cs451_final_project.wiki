@@ -12,14 +12,14 @@ ability to search listings
 
 USABILITY REQUIREMENTS (what the program should look like?)
 
-lists all created lists,
-lists all items in each list,
+lists all created jobs,
+map with all job locations,
 lists the salary for each listing,
 lists the location of job,
 
 RELIABILITY REQUIREMENTS (how reliable the system should be?)
 
-the system should not delete lists randomly,
+the system should not delete jobs randomly,
 the system should maintain updated information,
 
 PERFORMANCE REQUIREMENTS (how efficient should the system be?)
@@ -34,7 +34,7 @@ bug reports that are created by users
 
 DESIGN REQUIREMENTS (design constraints?)
 
-Home page, search page, listing page
+Home page, search page, job listing page
 
 IMPLEMENTATION REQUIREMENTS (contraints on the way the software is built)
 
