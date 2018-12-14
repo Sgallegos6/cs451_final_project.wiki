@@ -1,4 +1,4 @@
-* User must be able search job listings within 100 miles of NMHU
+*User must be able search job listings within 100 miles of NMHU
 
 *User must be able to click on markers with job information 
 
