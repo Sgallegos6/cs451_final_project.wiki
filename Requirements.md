@@ -40,11 +40,9 @@ Home page, search page, job listing page
 
 Django Framework,
 Bootstrap,
-Leaflet,
 Python/Html/Java,
 Geopy
 
 **INTERFACE REQUIREMENTS (interfaces with other systems?)**
 
-Leaflet,
 Geopy
